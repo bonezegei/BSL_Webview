@@ -1,6 +1,14 @@
-loadNative("lib/webview.bzg", "webviewMgr");
+/*
+    Webview Usage
+    Author: Jofel Batutay (Bonezegei)
+    Date: August 19, 2026
+*/
+
+// include the library after Installation (" bzg install webview ")
+include("lib/webview.bzg");
 
 var wb = webviewMgr(1366,768,"BSL_Webview");
 
 wb.url("https://bonezegei.com");
+//wb.html("index.html"); // opening local HTML File
 wb.run();
