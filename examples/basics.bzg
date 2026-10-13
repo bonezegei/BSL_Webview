@@ -7,7 +7,7 @@
 // include the library after Installation (" bzg install webview ")
 include("lib/webview.bzg");
 
-var wb = webviewMgr(1366,768,"BSL_Webview");
+var wb = webview(1366,768,"BSL_Webview");
 
 wb.url("https://bonezegei.com");
 //wb.html("index.html"); // opening local HTML File
